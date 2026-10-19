@@ -117,6 +117,8 @@ def main(argv: list[str] | None = None) -> int:
 
     from ui.console import Console
 
+import utils.transport
+import utils.session
     root = tk.Tk()
     console = Console(root, cfg, video, tracker, gate, speech, session, exporter=exporter)
     try:
